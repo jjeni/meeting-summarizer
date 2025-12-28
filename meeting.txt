@@ -1,0 +1,50 @@
+[00:00] Jeni: Okay, let’s start. Can everyone hear me?
+[00:03] Arjun: Yes, loud and clear.
+[00:05] Meera: Yeah, all good.
+
+[00:08] Jeni: So, quick update from frontend. The dashboard is mostly done,
+around 80–85 percent. There are a few alignment issues and mobile view bugs.
+I should be able to finish those by next week.
+
+[00:24] Arjun: On backend side, auth APIs are complete. Job fetching is also
+working fine. The only thing pending is the email classification logic.
+I ran into some edge cases while testing.
+
+[00:41] Jeni: Is that blocking anything for MVP?
+[00:43] Arjun: Not fully blocking, but it affects the applied and rejected
+status accuracy.
+
+[00:50] Meera: I had a look at the app yesterday. Onboarding feels a bit empty.
+New users might not understand what to do first.
+
+[01:02] Jeni: Yeah, makes sense.
+[01:04] Meera: Maybe we can add a simple 3-step walkthrough on first login.
+Nothing fancy.
+
+[01:10] Ravi: From launch perspective, are we still targeting August end?
+[01:14] Jeni: If backend testing finishes on time, yes.
+[01:17] Arjun: I think I can close testing by the 22nd.
+
+[01:22] Ravi: Okay then let’s tentatively plan MVP launch on August 28.
+We can shift by a couple of days if needed.
+
+[01:30] Jeni: Sounds good.
+[01:32] Meera: I’ll take ownership of the onboarding walkthrough design.
+
+[01:36] Ravi: Cool. I’ll prepare a basic launch checklist and feedback form.
+
+[01:42] Jeni: Let’s also continue weekly syncs every Monday, same time?
+[01:46] All: Yes.
+
+[01:48] Jeni: Great, action items:
+- I’ll finish UI fixes by August 20
+- Arjun will complete email classification testing by August 22
+- Meera handles onboarding walkthrough
+- Ravi handles launch prep
+
+[02:05] Jeni: Anything else?
+[02:07] Arjun: Nothing from my side.
+[02:08] Meera: All good.
+[02:09] Ravi: Good to go.
+
+[02:10] Jeni: Okay, meeting adjourned.
