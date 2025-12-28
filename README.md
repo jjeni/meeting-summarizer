@@ -50,7 +50,7 @@ meeting-summarizer-cli/
 ### 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/your-username/meeting-summarizer-cli.git
+git clone https://github.com/jjeni/meeting-summarizer.git
 cd meeting-summarizer-cli
 ```
 
@@ -123,12 +123,3 @@ python summarize.py meeting.txt > meeting-output.txt
 
 ---
 
-## 📌 Resume Description
-
-> Built a Python-based CLI tool that summarizes meeting transcripts into concise bullet points using OpenAI’s API, featuring modular architecture, environment-based configuration, and production-ready CLI design.
-
----
-
-## 📄 License
-
-MIT License
