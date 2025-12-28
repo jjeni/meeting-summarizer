@@ -1,0 +1,7 @@
+• Frontend dashboard is ~85% complete with minor UI and mobile bugs remaining
+• Backend authentication and job APIs are completed
+• Email classification logic needs further testing and affects status accuracy
+• Team agreed to add a simple onboarding walkthrough for new users
+• MVP launch tentatively planned for August 28
+• Action items assigned to team members with clear deadlines
+• Weekly sync meetings will continue every Monday
